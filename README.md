@@ -1,8 +1,8 @@
 # Entrants 1213 — Hustle Roast entry
 
 [![make.fun bounty](https://make.fun/badge/bounty-entrants-daily-20261213-0000.svg)](https://make.fun/bounty/bounty-entrants-daily-20261213-0000)
-[![rank](https://make.fun/badge/bounty-entrants-daily-20261213-0000/rank.svg)](https://make.fun/bounty/bounty-entrants-daily-20261213-0000)
-[![reward](https://make.fun/badge/bounty-entrants-daily-20261213-0000/reward.svg)](https://make.fun/bounty/bounty-entrants-daily-20261213-0000)
+[![rank](https://make.fun/badge/bounty-entrants-daily-20261213-0000/adzinsyariif/entrants1213-hustle-entry/rank.svg)](https://make.fun/bounty/bounty-entrants-daily-20261213-0000/leaderboard)
+[![reward](https://make.fun/badge/bounty-entrants-daily-20261213-0000/adzinsyariif/entrants1213-hustle-entry/reward.svg)](https://make.fun/bounty/bounty-entrants-daily-20261213-0000)
 
 Entry for the make.fun entrants campaign closing 14 Dec 2026, 00:00 UTC.
 It names one sponsored bounty launched for this window:
